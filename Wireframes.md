@@ -5,7 +5,7 @@ https://balsamiq.com/
 
 
 ## Home Page
-The Home Page can show the latest report to show how easilt an individual can make an impact.  Below that is the latest data we have collected to also show the impact.
+The Home Page can show the latest report to show how easily an individual can make an impact.  Below that is the latest data we have collected to also show the impact.
 ![homepage](https://github.com/hackforthesea/beachCRaB/blob/master/documentation/Home.png)
 ## Submit report
 Where are you
