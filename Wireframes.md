@@ -3,7 +3,6 @@
 We are using Balsamiq. There are some licenses posted on our Slack space
 https://balsamiq.com/
 
-# Mockups
 
 ## Home Page
 The Home Page can show the latest report to show how easilt an individual can make an impact.  Below that is the latest data we have collected to also show the impact.
