@@ -8,7 +8,7 @@ https://balsamiq.com/
 The Home Page can show the latest report to show how easily an individual can make an impact.  Below that is the latest data we have collected to also show the impact.
 ![homepage](https://github.com/hackforthesea/beachCRaB/blob/master/documentation/Home.png)
 ## Submit report
-We want it it to be extremely easy to submit data. Very little info is required.
+We want it to be extremely easy to submit data. Very little info is required.
 
 * Form Fields: Some optional
 * Search: should auto-populate when user types in the field
