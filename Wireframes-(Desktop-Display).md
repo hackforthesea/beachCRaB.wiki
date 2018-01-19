@@ -1,8 +1,8 @@
 # Tools
 
-We are using Balsamiq. There are some licenses posted on our Slack space
+We are using Balsamiq to create wireframes. There are some licenses posted on our Slack space
 https://balsamiq.com/
-
+We also had some screenshots created a the hackathon
 
 ## Home Page
 The Home Page can show the latest report to show how easily an individual can make an impact.  Below that is the latest data we have collected to also show the impact.
