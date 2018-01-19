@@ -26,3 +26,7 @@ We want it it to be extremely easy to submit data. Very little info is required.
 **Submit Report Response**
 After the user submits they should be brought to the home page where we always show the latest report and latest data
 Thank you <name>. Look how you contributed.
+
+#  Litter flow analysis display
+
+# News section, ban the bag
